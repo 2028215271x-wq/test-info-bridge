@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50680168,
+    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+    "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+    "score": 245,
+    "descendants": 41
+  },
+  {
+    "id": 50676723,
+    "title": "Audible removes download option for purchased audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "score": 728,
+    "descendants": 309
+  },
+  {
+    "id": 50679708,
+    "title": "Computer Disease",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "score": 101,
+    "descendants": 36
+  },
+  {
+    "id": 50676390,
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "score": 723,
+    "descendants": 244
+  },
+  {
+    "id": 50680175,
+    "title": "5.0 Earthquake West of LA",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "score": 35,
+    "descendants": 4
+  }
+]
