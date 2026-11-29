@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50684400,
+    "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "score": 174,
+    "descendants": 46
+  },
+  {
+    "id": 50685334,
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "score": 13,
+    "descendants": 0
+  },
+  {
+    "id": 50641990,
+    "title": "Optimizing Rustc's next trait solver",
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "score": 75,
+    "descendants": 3
+  },
+  {
+    "id": 50682659,
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "score": 276,
+    "descendants": 118
+  },
+  {
+    "id": 50681616,
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "score": 402,
+    "descendants": 121
+  }
+]
