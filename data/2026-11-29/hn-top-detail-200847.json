@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50690685,
+    "title": "Why I can't sell you a \u20ac1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "score": 229,
+    "descendants": 84
+  },
+  {
+    "id": 50689903,
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "score": 143,
+    "descendants": 55
+  },
+  {
+    "id": 50689816,
+    "title": "If you want failover to work well, use it often",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "score": 144,
+    "descendants": 36
+  },
+  {
+    "id": 50690043,
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "score": 92,
+    "descendants": 43
+  },
+  {
+    "id": 50686688,
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "score": 520,
+    "descendants": 265
+  }
+]
