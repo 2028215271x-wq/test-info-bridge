@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50707834,
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+    "url": "https://cirg.org/statements/1/?dedupe",
+    "score": 277,
+    "descendants": 176
+  },
+  {
+    "id": 50707904,
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "score": 145,
+    "descendants": 57
+  },
+  {
+    "id": 50707866,
+    "title": "Best Buy will officially sell physical media in stores again",
+    "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+    "score": 124,
+    "descendants": 66
+  },
+  {
+    "id": 50705136,
+    "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+    "url": "https://www.crowdgpt.net/",
+    "score": 294,
+    "descendants": 116
+  },
+  {
+    "id": 50701252,
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "score": 512,
+    "descendants": 707
+  }
+]
