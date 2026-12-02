@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50718402,
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "score": 961,
+    "descendants": 404
+  },
+  {
+    "id": 50698717,
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/",
+    "score": 363,
+    "descendants": 510
+  },
+  {
+    "id": 50720734,
+    "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+    "score": 131,
+    "descendants": 35
+  },
+  {
+    "id": 50718594,
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "score": 75,
+    "descendants": 32
+  },
+  {
+    "id": 50717444,
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "score": 433,
+    "descendants": 108
+  }
+]

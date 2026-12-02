@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50698797,
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "score": 1098,
+    "descendants": 373
+  },
+  {
+    "id": 50722317,
+    "title": "Warren Buffett has died",
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "score": 990,
+    "descendants": 386
+  },
+  {
+    "id": 50718402,
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "score": 961,
+    "descendants": 404
+  },
+  {
+    "id": 50698903,
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "score": 925,
+    "descendants": 460
+  },
+  {
+    "id": 50707834,
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
+    "score": 801,
+    "descendants": 435
+  }
+]
