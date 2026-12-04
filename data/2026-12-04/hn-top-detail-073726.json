@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50756729,
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "score": 110,
+    "descendants": 58
+  },
+  {
+    "id": 50756380,
+    "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "score": 68,
+    "descendants": 2
+  },
+  {
+    "id": 50754860,
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "score": 458,
+    "descendants": 245
+  },
+  {
+    "id": 50748168,
+    "title": "How far behind are open-weight models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "score": 630,
+    "descendants": 498
+  },
+  {
+    "id": 50755448,
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "score": 557,
+    "descendants": 123
+  }
+]
