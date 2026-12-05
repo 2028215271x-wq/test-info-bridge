@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50775641,
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "score": 445,
+    "descendants": 376
+  },
+  {
+    "id": 50776787,
+    "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "score": 47,
+    "descendants": 0
+  },
+  {
+    "id": 50772977,
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "score": 433,
+    "descendants": 215
+  },
+  {
+    "id": 50774578,
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "score": 189,
+    "descendants": 64
+  },
+  {
+    "id": 50770970,
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "score": 688,
+    "descendants": 315
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50755448,
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "score": 1004,
+    "descendants": 246
+  },
+  {
+    "id": 50762585,
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "score": 972,
+    "descendants": 658
+  },
+  {
+    "id": 50772169,
+    "title": "Your Attention Costs $100k",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "score": 904,
+    "descendants": 408
+  },
+  {
+    "id": 50754860,
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "score": 862,
+    "descendants": 479
+  },
+  {
+    "id": 50768834,
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "score": 787,
+    "descendants": 403
+  }
+]
