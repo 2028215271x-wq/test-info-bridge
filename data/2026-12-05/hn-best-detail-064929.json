@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50744748,
+    "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
+    "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+    "score": 1290,
+    "descendants": 833
+  },
+  {
+    "id": 50749139,
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "score": 1072,
+    "descendants": 375
+  },
+  {
+    "id": 50755448,
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "score": 980,
+    "descendants": 240
+  },
+  {
+    "id": 50749376,
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "score": 968,
+    "descendants": 267
+  },
+  {
+    "id": 50744609,
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "score": 913,
+    "descendants": 459
+  }
+]
