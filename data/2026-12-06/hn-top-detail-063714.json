@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "score": 127,
+    "descendants": 26
+  },
+  {
+    "id": 50781297,
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "score": 24,
+    "descendants": 2
+  },
+  {
+    "id": 50775641,
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "score": 1042,
+    "descendants": 716
+  },
+  {
+    "id": 50780204,
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "score": 86,
+    "descendants": 27
+  },
+  {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "score": 237,
+    "descendants": 76
+  }
+]
