@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50810966,
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "score": 181,
+    "descendants": 77
+  },
+  {
+    "id": 50807594,
+    "title": "Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "score": 646,
+    "descendants": 251
+  },
+  {
+    "id": 50809372,
+    "title": "Updates to R2 Pricing in 2027",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+    "score": 122,
+    "descendants": 61
+  },
+  {
+    "id": 50809429,
+    "title": "Australia Post hacked, data of 5M customers accessed",
+    "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+    "score": 104,
+    "descendants": 43
+  },
+  {
+    "id": 50809071,
+    "title": "Donald Knuth, Near the End",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "score": 286,
+    "descendants": 204
+  }
+]
