@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50800677,
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "score": 369,
+    "descendants": 77
+  },
+  {
+    "id": 50798828,
+    "title": "Thank You HN: Six Years of Mathematics",
+    "url": "",
+    "score": 645,
+    "descendants": 78
+  },
+  {
+    "id": 50800830,
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "score": 148,
+    "descendants": 33
+  },
+  {
+    "id": 50799662,
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "score": 245,
+    "descendants": 82
+  },
+  {
+    "id": 50802424,
+    "title": "Beyond the Theorem Economy",
+    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "score": 37,
+    "descendants": 8
+  }
+]

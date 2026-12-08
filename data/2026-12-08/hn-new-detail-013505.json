@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50803180,
+    "title": "LightGBM refused AI contributions so we forked it and made it 27x faster",
+    "url": "https://mechafauna.ai/blog/falcata-1.3.0",
+    "score": 1,
+    "descendants": 1
+  },
+  {
+    "id": 50803168,
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 50803165,
+    "title": "A Schism in the OpenPGP World",
+    "url": "https://lwn.net/Articles/953797/",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 50803146,
+    "title": "Does Lung cancer affect smokers or non-smokers more?",
+    "url": "https://www.foxnews.com/health/americas-deadliest-cancer-hitting-unexpected-group-harder-than-ever",
+    "score": 1,
+    "descendants": 1
+  },
+  {
+    "id": 50803144,
+    "title": "MLB pitchers found guilty of rigging games, laundering money in corruption case",
+    "url": "https://www.cbc.ca/lite/story/9.7444960",
+    "score": 1,
+    "descendants": 0
+  }
+]
