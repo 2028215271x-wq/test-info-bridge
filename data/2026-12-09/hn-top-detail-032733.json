@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50810966,
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "score": 894,
+    "descendants": 447
+  },
+  {
+    "id": 50813672,
+    "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "score": 243,
+    "descendants": 87
+  },
+  {
+    "id": 50809071,
+    "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "score": 711,
+    "descendants": 501
+  },
+  {
+    "id": 50813095,
+    "title": "Vega",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "score": 314,
+    "descendants": 82
+  },
+  {
+    "id": 50810899,
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "score": 340,
+    "descendants": 123
+  }
+]
