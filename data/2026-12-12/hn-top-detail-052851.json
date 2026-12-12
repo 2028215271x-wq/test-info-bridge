@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50857431,
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "score": 1282,
+    "descendants": 722
+  },
+  {
+    "id": 50860580,
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "score": 202,
+    "descendants": 43
+  },
+  {
+    "id": 50859578,
+    "title": "Portable Markdown \u2013 A PDF Alternative",
+    "url": "https://portablemarkdown.com",
+    "score": 295,
+    "descendants": 135
+  },
+  {
+    "id": 50838363,
+    "title": "Show HN: I built a retro game console for my kids",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "score": 174,
+    "descendants": 43
+  },
+  {
+    "id": 50859662,
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "score": 223,
+    "descendants": 32
+  }
+]
