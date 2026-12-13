@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50872798,
+    "title": "Ask HN: What are you optimistic about?",
+    "url": "",
+    "score": 226,
+    "descendants": 422
+  },
+  {
+    "id": 50873078,
+    "title": "Memory safe C and C++, checked at compile time",
+    "url": "https://safe-c-project.github.io/",
+    "score": 200,
+    "descendants": 108
+  },
+  {
+    "id": 50870018,
+    "title": "I found re-used images in Alzheimer's papers",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "score": 568,
+    "descendants": 259
+  },
+  {
+    "id": 50870672,
+    "title": "The extended Riemann hypothesis",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "score": 391,
+    "descendants": 219
+  },
+  {
+    "id": 50874752,
+    "title": "Disappearing White Christmas",
+    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "score": 19,
+    "descendants": 13
+  }
+]
