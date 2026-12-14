@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50870018,
+    "title": "I found re-used images in Alzheimer's papers",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "score": 732,
+    "descendants": 322
+  },
+  {
+    "id": 50872798,
+    "title": "Ask HN: What are you optimistic about?",
+    "url": "",
+    "score": 643,
+    "descendants": 1230
+  },
+  {
+    "id": 50867875,
+    "title": "The abc conjecture [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "score": 620,
+    "descendants": 583
+  },
+  {
+    "id": 50869724,
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "score": 554,
+    "descendants": 181
+  },
+  {
+    "id": 50869171,
+    "title": "Cat Petting Simulator",
+    "url": "https://pet-the-cat.pages.dev/",
+    "score": 517,
+    "descendants": 153
+  }
+]
