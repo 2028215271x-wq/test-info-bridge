@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50899404,
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "score": 599,
+    "descendants": 269
+  },
+  {
+    "id": 50902382,
+    "title": "Beal's Conjecture Solved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "score": 38,
+    "descendants": 22
+  },
+  {
+    "id": 50895017,
+    "title": "Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "score": 1411,
+    "descendants": 1191
+  },
+  {
+    "id": 50889013,
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "score": 2150,
+    "descendants": 906
+  },
+  {
+    "id": 50854178,
+    "title": "How to get P-384 certificates from Let's Encrypt",
+    "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+    "score": 143,
+    "descendants": 53
+  }
+]

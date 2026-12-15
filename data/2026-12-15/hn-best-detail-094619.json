@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50889013,
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "score": 2150,
+    "descendants": 906
+  },
+  {
+    "id": 50888574,
+    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+    "score": 1710,
+    "descendants": 268
+  },
+  {
+    "id": 50895017,
+    "title": "Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "score": 1411,
+    "descendants": 1191
+  },
+  {
+    "id": 50894458,
+    "title": "Permission received from Arm to keep running this site",
+    "url": "https://arm.jonpalmisc.com/?date=20261214",
+    "score": 797,
+    "descendants": 92
+  },
+  {
+    "id": 50880229,
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "score": 658,
+    "descendants": 344
+  }
+]
