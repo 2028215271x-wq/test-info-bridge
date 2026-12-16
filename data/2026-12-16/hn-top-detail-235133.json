@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50924202,
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "score": 2021,
+    "descendants": 454
+  },
+  {
+    "id": 50925154,
+    "title": "Own Your Phone Initiative",
+    "url": "https://www.ownyourphone.org/",
+    "score": 548,
+    "descendants": 177
+  },
+  {
+    "id": 50925298,
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "score": 197,
+    "descendants": 81
+  },
+  {
+    "id": 50924548,
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "score": 287,
+    "descendants": 80
+  },
+  {
+    "id": 50923985,
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "score": 220,
+    "descendants": 64
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50928039,
+    "title": "Show HN: Browser-only PPTX compressor \u2013 benchmarked on 20 runs, data public",
+    "url": "https://aippt.org/compress-ppt",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 50928016,
+    "title": "Show HN: Agent Threads",
+    "url": "https://threads.swerdlow.dev/",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 50928004,
+    "title": "Canada's Bill C-22 has received royal assent",
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 50928001,
+    "title": "ResearchShelf: Self-hosted, server-first library for research papers",
+    "url": "https://github.com/aryan-pan/researchshelf",
+    "score": 1,
+    "descendants": 1
+  },
+  {
+    "id": 50927993,
+    "title": "Dejpeg \u2013 AI JPEG/WebP/AVIF artifact removal, saved as lossless PNG",
+    "url": "https://enhancer.englyk.com/",
+    "score": 1,
+    "descendants": 0
+  }
+]
