@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50921547,
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "score": 151,
+    "descendants": 72
+  },
+  {
+    "id": 50920167,
+    "title": "Micron and Apple expand partnership with American-made memory",
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "score": 168,
+    "descendants": 51
+  },
+  {
+    "id": 50920909,
+    "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "score": 107,
+    "descendants": 37
+  },
+  {
+    "id": 50921788,
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "score": 21,
+    "descendants": 6
+  },
+  {
+    "id": 50919789,
+    "title": "Decoupling the Unix Dynamic Linker from the C Library",
+    "url": "https://arxiv.org/abs/2612.23815",
+    "score": 121,
+    "descendants": 38
+  }
+]
