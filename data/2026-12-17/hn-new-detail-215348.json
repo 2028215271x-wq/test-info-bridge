@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50943333,
+    "title": "AI cyberattacks will be good for software engineers",
+    "url": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 50943256,
+    "title": "Claude Conjectures",
+    "url": "https://conjectures.claude.com/",
+    "score": 2,
+    "descendants": 0
+  },
+  {
+    "id": 50943225,
+    "title": "macOS securityd hands the System keychain master key to any process",
+    "url": "https://seriot.ch/security/macos_securityd_system.html",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 50943219,
+    "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
+    "url": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 50943198,
+    "title": "Hcsec-2026-64 \u2013 Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+    "score": 2,
+    "descendants": 0
+  }
+]
