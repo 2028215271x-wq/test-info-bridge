@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50927980,
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "url": "",
+    "score": 857,
+    "descendants": 348
+  },
+  {
+    "id": 50924202,
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "score": 2676,
+    "descendants": 655
+  },
+  {
+    "id": 50925154,
+    "title": "Own Your Phone",
+    "url": "https://www.ownyourphone.org/",
+    "score": 874,
+    "descendants": 257
+  },
+  {
+    "id": 50928210,
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "score": 232,
+    "descendants": 75
+  },
+  {
+    "id": 50928992,
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "score": 94,
+    "descendants": 12
+  }
+]

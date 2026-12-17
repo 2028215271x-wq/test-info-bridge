@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50924202,
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "score": 2676,
+    "descendants": 655
+  },
+  {
+    "id": 50906571,
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "score": 2489,
+    "descendants": 1256
+  },
+  {
+    "id": 50927814,
+    "title": "I don't want your goddamn Claude output",
+    "url": "",
+    "score": 1251,
+    "descendants": 574
+  },
+  {
+    "id": 50913048,
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "score": 1178,
+    "descendants": 398
+  },
+  {
+    "id": 50909348,
+    "title": "openpilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "score": 1107,
+    "descendants": 435
+  }
+]
