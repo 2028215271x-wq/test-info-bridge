@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50955002,
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "score": 619,
+    "descendants": 200
+  },
+  {
+    "id": 50957204,
+    "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "score": 38,
+    "descendants": 3
+  },
+  {
+    "id": 50957123,
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "score": 43,
+    "descendants": 33
+  },
+  {
+    "id": 50956530,
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "score": 84,
+    "descendants": 27
+  },
+  {
+    "id": 50954980,
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "score": 128,
+    "descendants": 7
+  }
+]
