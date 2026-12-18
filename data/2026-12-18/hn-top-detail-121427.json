@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50950000,
+    "title": "IP address retention by ISPs approved in Germany",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "score": 81,
+    "descendants": 44
+  },
+  {
+    "id": 50947153,
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "score": 490,
+    "descendants": 164
+  },
+  {
+    "id": 50948647,
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "score": 119,
+    "descendants": 41
+  },
+  {
+    "id": 50947421,
+    "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "score": 315,
+    "descendants": 84
+  },
+  {
+    "id": 50940325,
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "score": 1440,
+    "descendants": 354
+  }
+]
