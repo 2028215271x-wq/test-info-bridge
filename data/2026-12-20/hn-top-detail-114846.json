@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50975131,
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "url": "",
+    "score": 73,
+    "descendants": 37
+  },
+  {
+    "id": 50974454,
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "score": 207,
+    "descendants": 47
+  },
+  {
+    "id": 50945257,
+    "title": "We Still Need to Memorise",
+    "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "score": 42,
+    "descendants": 15
+  },
+  {
+    "id": 50929628,
+    "title": "The reconstructed Simula 1986 standard is now available",
+    "url": "",
+    "score": 85,
+    "descendants": 5
+  },
+  {
+    "id": 50950997,
+    "title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
+    "url": "https://github.com/jordanful/supergif",
+    "score": 47,
+    "descendants": 16
+  }
+]
