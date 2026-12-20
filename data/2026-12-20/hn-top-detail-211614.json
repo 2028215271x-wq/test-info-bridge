@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50979897,
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "score": 171,
+    "descendants": 37
+  },
+  {
+    "id": 50952276,
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "score": 217,
+    "descendants": 22
+  },
+  {
+    "id": 50977627,
+    "title": "Ask HN: What are your predictions for 2027?",
+    "url": "",
+    "score": 206,
+    "descendants": 469
+  },
+  {
+    "id": 50979750,
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "score": 85,
+    "descendants": 12
+  },
+  {
+    "id": 50980867,
+    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "score": 61,
+    "descendants": 15
+  }
+]
