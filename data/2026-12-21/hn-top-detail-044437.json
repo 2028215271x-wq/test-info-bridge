@@ -1,0 +1,37 @@
+[
+  {
+    "id": 50983207,
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "score": 669,
+    "descendants": 316
+  },
+  {
+    "id": 50983657,
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "score": 336,
+    "descendants": 97
+  },
+  {
+    "id": 50984235,
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "score": 102,
+    "descendants": 50
+  },
+  {
+    "id": 50984976,
+    "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "score": 37,
+    "descendants": 25
+  },
+  {
+    "id": 50980867,
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "score": 578,
+    "descendants": 171
+  }
+]
