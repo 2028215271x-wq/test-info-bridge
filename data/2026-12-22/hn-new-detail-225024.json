@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51015222,
+    "title": "Building a Microwave Anti-Drone Dish with Plans [video]",
+    "url": "https://www.youtube.com/watch?v=zJhxwS2OgvA",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 51015197,
+    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "url": "https://tellviolet.com/",
+    "score": 1,
+    "descendants": 1
+  },
+  {
+    "id": 51015190,
+    "title": "Aligning AIs by giving them coherent social roles",
+    "url": "https://tomenergy.substack.com/p/two-paths-to-ai-alignment-ais-as",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 51015182,
+    "title": "LLM & Quantization",
+    "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 51015171,
+    "title": "Bicycle (2023)",
+    "url": "https://ciechanow.ski/bicycle/",
+    "score": 1,
+    "descendants": 1
+  }
+]
