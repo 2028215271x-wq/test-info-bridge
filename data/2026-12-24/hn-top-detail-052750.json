@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51032133,
+    "title": "A sonnet for another machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "score": 250,
+    "descendants": 240
+  },
+  {
+    "id": 50999769,
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "score": 553,
+    "descendants": 825
+  },
+  {
+    "id": 51025885,
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "score": 996,
+    "descendants": 140
+  },
+  {
+    "id": 51010247,
+    "title": "The PalmPilot was a software wonderland\u2013no app store required",
+    "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "score": 66,
+    "descendants": 36
+  },
+  {
+    "id": 51030873,
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "score": 344,
+    "descendants": 188
+  }
+]
