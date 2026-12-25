@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51054669,
+    "title": "Show HN: Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+    "url": "https://github.com/blaneart/chatporteur",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 51054664,
+    "title": "Which AI builds the best 3D models?",
+    "url": "https://rickshawbench.com/",
+    "score": 1,
+    "descendants": 1
+  },
+  {
+    "id": 51054657,
+    "title": "IEEE Commemorates 150 Years of the Telephone",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "score": 2,
+    "descendants": 0
+  },
+  {
+    "id": 51054655,
+    "title": "Universal Algorithms for the Constraint Satisfaction Problem",
+    "url": "https://arxiv.org/abs/2612.39321",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 51054650,
+    "title": "HORNET: High-Speed Onion Routing at the Network Layer",
+    "url": "https://arxiv.org/abs/1507.05724",
+    "score": 2,
+    "descendants": 0
+  }
+]
