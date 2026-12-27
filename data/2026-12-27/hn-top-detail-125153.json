@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51072633,
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "score": 102,
+    "descendants": 28
+  },
+  {
+    "id": 51072336,
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "score": 102,
+    "descendants": 48
+  },
+  {
+    "id": 51071146,
+    "title": "Dav1d 1.6.0 Concorde",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "score": 167,
+    "descendants": 37
+  },
+  {
+    "id": 51062875,
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "score": 1081,
+    "descendants": 422
+  },
+  {
+    "id": 51065904,
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "score": 383,
+    "descendants": 30
+  }
+]
