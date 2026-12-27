@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51074546,
+    "title": "Pulling Up the Ladder, Locking Down the Future",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "score": 570,
+    "descendants": 241
+  },
+  {
+    "id": 51075712,
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "score": 350,
+    "descendants": 66
+  },
+  {
+    "id": 51073598,
+    "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "score": 304,
+    "descendants": 219
+  },
+  {
+    "id": 51045308,
+    "title": "Everything I know about arithmetic tensor geometry",
+    "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+    "score": 46,
+    "descendants": 14
+  },
+  {
+    "id": 51072633,
+    "title": "New Collision Attacks on SHA-512",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "score": 488,
+    "descendants": 156
+  }
+]
