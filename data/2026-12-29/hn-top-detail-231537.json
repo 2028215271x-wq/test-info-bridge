@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51109070,
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "score": 492,
+    "descendants": 167
+  },
+  {
+    "id": 51109767,
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "",
+    "score": 161,
+    "descendants": 121
+  },
+  {
+    "id": 51104011,
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 1438,
+    "descendants": 736
+  },
+  {
+    "id": 51110905,
+    "title": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "score": 64,
+    "descendants": 15
+  },
+  {
+    "id": 51106419,
+    "title": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
+    "score": 513,
+    "descendants": 215
+  }
+]
