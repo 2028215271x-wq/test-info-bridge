@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51109070,
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "score": 928,
+    "descendants": 379
+  },
+  {
+    "id": 51109767,
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "",
+    "score": 432,
+    "descendants": 327
+  },
+  {
+    "id": 51104011,
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 1610,
+    "descendants": 808
+  },
+  {
+    "id": 51111927,
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "score": 213,
+    "descendants": 17
+  },
+  {
+    "id": 51106581,
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "score": 245,
+    "descendants": 30
+  }
+]

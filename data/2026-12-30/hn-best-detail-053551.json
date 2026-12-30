@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51083345,
+    "title": "I'm Exhausted",
+    "url": "",
+    "score": 2112,
+    "descendants": 879
+  },
+  {
+    "id": 51086611,
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "score": 2048,
+    "descendants": 593
+  },
+  {
+    "id": 51093837,
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "score": 2031,
+    "descendants": 518
+  },
+  {
+    "id": 51104011,
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 1610,
+    "descendants": 808
+  },
+  {
+    "id": 51083354,
+    "title": "US launches airstrikes on Cuba",
+    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "score": 1150,
+    "descendants": 2377
+  }
+]
