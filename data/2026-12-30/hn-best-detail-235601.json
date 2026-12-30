@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51104011,
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 1755,
+    "descendants": 866
+  },
+  {
+    "id": 51109070,
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "score": 1392,
+    "descendants": 629
+  },
+  {
+    "id": 51114459,
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "score": 1353,
+    "descendants": 575
+  },
+  {
+    "id": 51097445,
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "score": 1124,
+    "descendants": 781
+  },
+  {
+    "id": 51104148,
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "score": 1019,
+    "descendants": 443
+  }
+]

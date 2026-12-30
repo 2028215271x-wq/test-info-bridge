@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51125724,
+    "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "score": 140,
+    "descendants": 43
+  },
+  {
+    "id": 51120999,
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "score": 839,
+    "descendants": 424
+  },
+  {
+    "id": 51125566,
+    "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "score": 59,
+    "descendants": 15
+  },
+  {
+    "id": 51120884,
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "score": 651,
+    "descendants": 135
+  },
+  {
+    "id": 51125003,
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "score": 95,
+    "descendants": 24
+  }
+]

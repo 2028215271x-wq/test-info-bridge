@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51126403,
+    "title": "Her husband had a secret. She's taking his ashes to do things he hated",
+    "url": "https://www.washingtonpost.com/style/2026/12/28/her-husband-had-secret-shes-taking-his-ashes-do-things-he-hates/",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 51126393,
+    "title": "Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist",
+    "url": "https://github.com/minimaxir/qoolr",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 51126376,
+    "title": "Developers are leaving the Anthropic ecosystem in droves",
+    "url": "https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves",
+    "score": 2,
+    "descendants": 0
+  },
+  {
+    "id": 51126372,
+    "title": "Show HN: LLM Inference on a VAX",
+    "url": "https://github.com/dboreham/vaxllm",
+    "score": 1,
+    "descendants": 0
+  },
+  {
+    "id": 51126369,
+    "title": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+    "url": "https://github.com/checkmate-automate/certicom-seed-provenance/tree/main/kea",
+    "score": 1,
+    "descendants": 0
+  }
+]
