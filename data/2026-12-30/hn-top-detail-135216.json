@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51090202,
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "url": "",
+    "score": 530,
+    "descendants": 348
+  },
+  {
+    "id": 51109070,
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "score": 1220,
+    "descendants": 537
+  },
+  {
+    "id": 51102019,
+    "title": "Why is it so hard to buy things that work? (2022)",
+    "url": "https://danluu.com/nothing-works/",
+    "score": 68,
+    "descendants": 42
+  },
+  {
+    "id": 51117176,
+    "title": "Show HN: Websites that closed for the holidays for security reasons",
+    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "score": 116,
+    "descendants": 77
+  },
+  {
+    "id": 51115843,
+    "title": "A fast, formally verified, and trustworthy Wasm compiler",
+    "url": "https://arxiv.org/abs/2612.42643",
+    "score": 115,
+    "descendants": 40
+  }
+]
