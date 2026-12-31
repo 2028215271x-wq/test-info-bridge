@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51114459,
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "score": 1423,
+    "descendants": 606
+  },
+  {
+    "id": 51130170,
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "score": 1334,
+    "descendants": 2
+  },
+  {
+    "id": 51120999,
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "score": 1264,
+    "descendants": 587
+  },
+  {
+    "id": 51133672,
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "score": 1239,
+    "descendants": 440
+  },
+  {
+    "id": 51120884,
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "score": 1121,
+    "descendants": 237
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51136885,
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "score": 414,
+    "descendants": 88
+  },
+  {
+    "id": 51134890,
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "score": 546,
+    "descendants": 520
+  },
+  {
+    "id": 51139415,
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "score": 43,
+    "descendants": 18
+  },
+  {
+    "id": 51138528,
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "score": 486,
+    "descendants": 346
+  },
+  {
+    "id": 51139625,
+    "title": "Open Problems in History",
+    "url": "https://historyproblems.com/about",
+    "score": 23,
+    "descendants": 3
+  }
+]
