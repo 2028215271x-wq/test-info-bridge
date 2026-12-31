@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51130170,
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "score": 700,
+    "descendants": 268
+  },
+  {
+    "id": 51130763,
+    "title": "Tell HN: Happy New Year",
+    "url": "",
+    "score": 301,
+    "descendants": 105
+  },
+  {
+    "id": 51131916,
+    "title": "4chan has now banned real pornography site-wide",
+    "url": "",
+    "score": 74,
+    "descendants": 51
+  },
+  {
+    "id": 51131787,
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "score": 56,
+    "descendants": 9
+  },
+  {
+    "id": 51132740,
+    "title": "9,502 programming languages in one self-reproducing loop",
+    "url": "https://ghuntley.com/quine/",
+    "score": 8,
+    "descendants": 1
+  }
+]
