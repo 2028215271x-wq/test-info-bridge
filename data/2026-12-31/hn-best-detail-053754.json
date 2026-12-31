@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51104011,
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 1763,
+    "descendants": 872
+  },
+  {
+    "id": 51109070,
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "score": 1402,
+    "descendants": 636
+  },
+  {
+    "id": 51114459,
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "score": 1386,
+    "descendants": 588
+  },
+  {
+    "id": 51120999,
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "score": 1035,
+    "descendants": 484
+  },
+  {
+    "id": 51104148,
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "score": 1028,
+    "descendants": 450
+  }
+]

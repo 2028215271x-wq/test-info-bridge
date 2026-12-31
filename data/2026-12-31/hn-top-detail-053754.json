@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51128612,
+    "title": "Request Your Claude Data",
+    "url": "https://declauding.org/",
+    "score": 91,
+    "descendants": 2
+  },
+  {
+    "id": 51125724,
+    "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "score": 460,
+    "descendants": 300
+  },
+  {
+    "id": 51120999,
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "score": 1035,
+    "descendants": 484
+  },
+  {
+    "id": 51128534,
+    "title": "We live in a poorly written sci-fi movie",
+    "url": "https://galshaya.com/sci-fi",
+    "score": 34,
+    "descendants": 5
+  },
+  {
+    "id": 51127216,
+    "title": "Computer, Please",
+    "url": "https://computerplease.dev/",
+    "score": 108,
+    "descendants": 38
+  }
+]
