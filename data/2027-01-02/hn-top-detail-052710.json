@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51155532,
+    "title": "Stewart Brand has died",
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "score": 250,
+    "descendants": 40
+  },
+  {
+    "id": 51147014,
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "",
+    "score": 421,
+    "descendants": 378
+  },
+  {
+    "id": 51156201,
+    "title": "StarCraft Ghost Full Game Restored (Mostly)",
+    "url": "https://ghost.hack.build",
+    "score": 30,
+    "descendants": 4
+  },
+  {
+    "id": 51154827,
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "score": 134,
+    "descendants": 57
+  },
+  {
+    "id": 51148915,
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "score": 749,
+    "descendants": 243
+  }
+]
