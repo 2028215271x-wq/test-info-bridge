@@ -1,0 +1,37 @@
+[
+  {
+    "id": 51155532,
+    "title": "Stewart Brand has died",
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "score": 629,
+    "descendants": 112
+  },
+  {
+    "id": 51156787,
+    "title": "Blood language: More sweat and tears than proper benchmarking",
+    "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "score": 420,
+    "descendants": 156
+  },
+  {
+    "id": 51157653,
+    "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+    "url": "https://font.subf.dev/?v=8",
+    "score": 135,
+    "descendants": 42
+  },
+  {
+    "id": 51159124,
+    "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+    "url": "https://data.pewdiepie.com/",
+    "score": 86,
+    "descendants": 60
+  },
+  {
+    "id": 51159069,
+    "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+    "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+    "score": 25,
+    "descendants": 13
+  }
+]
